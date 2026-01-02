@@ -1,0 +1,11 @@
+HR Policy Summary:
+- Employees are entitled to 20 days of paid vacation per year.
+- Unused vacation days can be carried over to the next year, up to a maximum of 10 days.
+- Sick leave is provided at 10 days per year.
+- standard working hours are from 9:30 AM to 5:30 PM, Monday to Friday.
+- National holidays are company-wide off days.
+- Notice period for resignation is 31 days.
+- Maternity leave is available for 12 weeks, while paternity leave is available for 2 weeks.
+- Employees are eligible for health insurance after 3 months of employment.
+- Performance reviews are conducted annually.
+- Overtime work must be approved by a supervisor and is compensated at 1.5 times
