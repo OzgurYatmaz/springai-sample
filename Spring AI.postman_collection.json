@@ -1,0 +1,93 @@
+{
+	"info": {
+		"_postman_id": "464dddd1-1bd8-4ee5-b1f7-ea2ec2e470f8",
+		"name": "Spring AI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37811430",
+		"_collection_link": "https://id3555.postman.co/workspace/id3-Workspace~2b62ca7a-499d-410e-b620-739ce4ca2320/collection/37811430-464dddd1-1bd8-4ee5-b1f7-ea2ec2e470f8?action=share&source=collection_link&creator=37811430"
+	},
+	"item": [
+		{
+			"name": "chat with HR agent",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/chat?message=how to reset my password?",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"chat"
+					],
+					"query": [
+						{
+							"key": "message",
+							"value": "how to reset my password?"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get email response",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/email?customerMessage=I cannot reach my account. It says account is loocked, please help&customerName=Ahmed",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"email"
+					],
+					"query": [
+						{
+							"key": "customerMessage",
+							"value": "I cannot reach my account. It says account is loocked, please help"
+						},
+						{
+							"key": "customerName",
+							"value": "Ahmed"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Prompt Stuffing",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/prompt-stuffing?message=I used 3 days vacation this year. How many of the will be forwarded to next year",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"prompt-stuffing"
+					],
+					"query": [
+						{
+							"key": "message",
+							"value": "I used 3 days vacation this year. How many of the will be forwarded to next year"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

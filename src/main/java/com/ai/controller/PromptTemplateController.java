@@ -29,7 +29,7 @@ public class PromptTemplateController {
                 @RequestParam("customerMessage") String customerMessage) {
     return chatClient
         .prompt()
-        .advisors(new TokenUsageAuditAdvisor())
+//        .advisors(new TokenUsageAuditAdvisor())
         .system("""
             You are professional customer service assistant which helps drafting email responses 
             to improve productivity of customer support team.

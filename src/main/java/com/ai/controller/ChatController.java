@@ -26,7 +26,7 @@ public class ChatController {
   public String chat(@RequestParam("message") String message) {
     return chatClient
         .prompt()
-        .advisors(new TokenUsageAuditAdvisor())
+//        .advisors(new TokenUsageAuditAdvisor())
 //        .system("""
 //            You are internal HR assistant. Your role is to help the user with their HR related queries.
 //            If user asks outside of HR domain, politely inform them that you can only assist with HR related queries.
